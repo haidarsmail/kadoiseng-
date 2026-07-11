@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kado Virtual</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="stars"></div>
+  <div class="phone">
+    <section class="page active" id="page-qr">
+      <p class="small-top">untuk diganti</p>
+      <div class="scan-box">
+        <div class="corner c1"></div>
+        <div class="corner c2"></div>
+        <div class="corner c3"></div>
+        <div class="corner c4"></div>
+        <div class="qr-card">QR</div>
+      </div>
+      <button class="circle-btn" onclick="nextPage()">⌄</button>
+    </section>
+
+    <section class="page" id="page-envelope">
+      <p class="small-top">untuk diganti</p>
+      <h1 class="script-title">Press the Envelope</h1>
+
+      <div class="envelope-wrap" onclick="nextPage()">
+        <div class="envelope">
+          <div class="flap"></div>
+          <div class="letter-inside"></div>
+          <div class="body-env"></div>
+          <div class="seal"></div>
+        </div>
+      </div>
+
+      <div class="progress-line"></div>
+      <p class="hint">Klik amplopnya</p>
+    </section>
+
+    <section class="page" id="page-unlock">
+      <h1 class="script-title side">Unlock the Surprise</h1>
+
+      <div class="clock">🕰️</div>
+      <div class="camera">
+        <div class="lens"></div>
+        <div class="shine"></div>
+      </div>
+
+      <div class="gift">🎁</div>
+      <p class="mini-text">sentuh tombol di bawah</p>
+      <button class="buka" onclick="nextPage()">BUKA</button>
+    </section>
+
+    <section class="page" id="page-gallery">
+      <div class="photo-stack">
+        <div class="photo p1"><img src="assets/foto1.jpg" alt="Foto 1" onerror="this.style.display='none'"><span>foto 1</span></div>
+        <div class="photo p2"><img src="assets/foto2.jpg" alt="Foto 2" onerror="this.style.display='none'"><span>foto 2</span></div>
+        <div class="photo p3"><img src="assets/foto3.jpg" alt="Foto 3" onerror="this.style.display='none'"><span>foto 3</span></div>
+        <div class="photo p4"><img src="assets/foto4.jpg" alt="Foto 4" onerror="this.style.display='none'"><span>foto 4</span></div>
+      </div>
+
+      <div class="heart big">♡</div>
+      <div class="heart small">♡</div>
+      <h2 class="nama">100%<br><span>untuk kamu</span></h2>
+      <button class="buka" onclick="nextPage()">BUKA</button>
+    </section>
+
+    <section class="page" id="page-letter">
+      <h1 class="script-title right">Sweet Message</h1>
+      <div class="note-card">
+        <p id="typingText"></p>
+      </div>
+
+      <div class="frame-frame">
+        <img src="assets/foto5.jpg" alt="Foto 5" onerror="this.style.display='none'">
+        <span>foto</span>
+      </div>
+
+      <button class="buka" onclick="nextPage()">BUKA</button>
+    </section>
+
+    <section class="page" id="page-music">
+      <h1 class="script-title">Press the Music</h1>
+
+      <div class="music-card">
+        <div class="cover">
+          <img src="assets/foto6.jpg" alt="Cover" onerror="this.style.display='none'">
+          <span>cover</span>
+        </div>
+
+        <div class="music-info">
+          <p class="song-title">Lagu Untuk Kamu</p>
+          <p class="song-subtitle">klik play yaa</p>
+
+          <div class="player">
+            <button onclick="toggleMusic()" id="playBtn">▶</button>
+            <div class="bar"><div id="barFill"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="youtube-box">
+        <div class="yt-icon">▶</div>
+        <p>Playlist kenangan</p>
+      </div>
+
+      <audio id="music" src="assets/lagu.mp3"></audio>
+
+      <button class="buka replay" onclick="restart()">ULANGI</button>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
